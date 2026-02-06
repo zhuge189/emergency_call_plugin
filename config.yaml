@@ -1,0 +1,35 @@
+simulation_mode: true
+
+emergency_contacts:
+  - "110"
+  - "120"
+  - "+8613800138000"
+
+plugin:
+  name: "emergency_call"
+  version: "1.0.0"
+  description: "Emergency call trigger based on IMU fall detection"
+
+sensors:
+  imu:
+    enabled: true
+    sample_rate: 100
+    fall_threshold: 2.5
+    debounce_time: 2.0
+
+comms:
+  notifier:
+    enabled: true
+    channels: ["console"]
+  emergency_caller:
+    enabled: true
+    contacts: ["110", "120"]
+    auto_call: true
+
+privacy:
+  consent_granted: true
+  video_retention_hours: 24
+
+location:
+  default_latitude: 39.9042
+  default_longitude: 116.4074

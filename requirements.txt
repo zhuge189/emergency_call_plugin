@@ -1,0 +1,8 @@
+pyyaml>=6.0
+numpy>=1.24
+scipy>=1.10
+twilio>=8.0        # Call/SMS API (free in test mode)
+websockets>=12.0
+python-dotenv>=1.0
+fastapi>=0.100     # Optional: Provide REST API for OM1 to call
+uvicorn>=0.23
